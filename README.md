@@ -71,5 +71,5 @@ Team project, extended after the module.
 </p>
 
 **Solves hexagonal regex crosswords from their constraints** · `Haskell`  
-**Regex parser, pretty printer and bounded language generator, with 60 tests** · `Haskell`  
+**Regex parser, pretty printer and bounded language generator, with 100 tests** · `Haskell`  
 [![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/regexle-solver)
