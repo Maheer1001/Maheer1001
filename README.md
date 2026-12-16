@@ -8,7 +8,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheer-mirza-633bbb272/)
 
-MEng Computer Science student at the University of Southampton. Part-time Junior Tech Analyst at Syngenta, where I build LLM-assisted data pipelines in Python and run them on AWS (ECS/Fargate, RDS, Terraform). My MEng project grades diabetic retinopathy from retinal photos and outlines the lesions behind each grade.
+MEng Computer Science student at the University of Southampton. Part-time Junior Tech Analyst at Syngenta, where I build Python pipelines that load ServiceNow and Amplitude data into PostgreSQL on Amazon RDS for Power BI reporting, and am designing their move to scheduled containers on AWS (ECS/Fargate, Terraform); before that I built LLM classifiers for IT tickets there. For my MEng project I'm building a model that grades diabetic retinopathy (0–4) from retinal photos and segments the lesions behind each grade.
 
 ## Meteor Trajectory Simulator · meteor-trajectory-simulator
 
@@ -20,6 +20,17 @@ MEng Computer Science student at the University of Southampton. Part-time Junior
 **Mix up to four materials or load famous impacts; heat, earthquake, ejecta and tsunami effects on a geodesic world map; true-scale Earth and HLSL fireball shaders; 277 tests** · `HLSL · Cinemachine · NUnit`  
 A-Level Computer Science NEA, rebuilt with a tested physics core.  
 [![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/meteor-trajectory-simulator)
+
+## Bot Detection System · bot-detection-system
+
+<p align="left">
+  <img src="media/bot-detection-system.gif" alt="How a visit is scored (website guard, scanner, two 1D CNNs, then trusted, easy, medium or hard), all six captcha puzzles being solved, and the re-score after a right answer" width="600"/>
+</p>
+
+**Tells people from bots by how they move and type: two 1D CNNs score the mouse and keystroke stream from a scanner injected into every page** · `Python · PyTorch · Flask`  
+**A reverse-proxy guard sends suspicious visitors to a captcha as hard as they look suspicious: six open-source puzzle types, re-scored after each pass; 179 tests** · `React · TypeScript · PostgreSQL`  
+Team project, extended after the module.  
+[![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/bot-detection-system)
 
 ## Clinic Booking App · clinic-booking-app
 
@@ -63,14 +74,3 @@ Includes an independent rules engine verified move-for-move against the original
 **Lexer, parser, type checker and evaluator, plus a VS Code syntax extension** · `Haskell · TextMate`  
 Team project, extended after the module.  
 [![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/rql-interpreter)
-
-## Bot Detection System · bot-detection-system
-
-<p align="left">
-  <img src="media/bot-detection-system.gif" alt="How a visit is scored (website guard, scanner, two 1D CNNs, then trusted, easy, medium or hard), all six captcha puzzles being solved, and the re-score after a right answer" width="600"/>
-</p>
-
-**Tells people from bots by how they move and type: two 1D CNNs score the mouse and keystroke stream from a scanner injected into every page** · `Python · PyTorch · Flask`  
-**A reverse-proxy guard sends suspicious visitors to a captcha as hard as they look suspicious: six open-source puzzle types, re-scored after each pass; 179 tests** · `React · TypeScript · PostgreSQL`  
-Team project, extended after the module.  
-[![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/bot-detection-system)
