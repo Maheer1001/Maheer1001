@@ -8,7 +8,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheer-mirza-633bbb272/)
 
-MEng Computer Science student at the University of Southampton. Part-time Junior Tech Analyst at Syngenta, where I build LLM-assisted data pipelines in Python and run them on AWS (ECS/Fargate, RDS, Terraform). My MEng project grades diabetic retinopathy from retinal photos and outlines the lesions behind each grade.
+MEng Computer Science student at the University of Southampton. Part-time Junior Tech Analyst at Syngenta, where I build Python pipelines that load ServiceNow and Amplitude data into PostgreSQL on Amazon RDS for Power BI reporting, and am designing their move to scheduled containers on AWS (ECS/Fargate, Terraform); before that I built LLM classifiers for IT tickets there. For my MEng project I'm building a model that grades diabetic retinopathy (0–4) from retinal photos and segments the lesions behind each grade.
 
 ## Meteor Trajectory Simulator · meteor-trajectory-simulator
 
