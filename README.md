@@ -64,12 +64,13 @@ Includes an independent rules engine verified move-for-move against the original
 Team project, extended after the module.  
 [![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/rql-interpreter)
 
-## Regex Puzzle Solver · regexle-solver
+## Bot Detection System · bot-detection-system
 
 <p align="left">
-  <img src="media/regexle-solver.png" alt="Nine regex constraints solved into a hexagonal letter grid" width="440"/>
+  <img src="media/bot-detection-system.gif" alt="How a visit is scored (website guard, scanner, two 1D CNNs, then trusted, easy, medium or hard), all six captcha puzzles being solved, and the re-score after a right answer" width="600"/>
 </p>
 
-**Solves hexagonal regex crosswords from their constraints** · `Haskell`  
-**Regex parser, pretty printer and bounded language generator, with 100 tests** · `Haskell`  
-[![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/regexle-solver)
+**Tells people from bots by how they move and type: two 1D CNNs score the mouse and keystroke stream from a scanner injected into every page** · `Python · PyTorch · Flask`  
+**A reverse-proxy guard sends suspicious visitors to a captcha as hard as they look suspicious: six open-source puzzle types, re-scored after each pass; 179 tests** · `React · TypeScript · PostgreSQL`  
+Team project, extended after the module.  
+[![Code](https://img.shields.io/badge/Code-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheer1001/bot-detection-system)
